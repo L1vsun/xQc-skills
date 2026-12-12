@@ -5,6 +5,8 @@ description: "Prototype multiple reversible alternatives before committing when 
 
 # Why are you making me pick? Build both.
 
+**Stream origin:** He reportedly set up a blind comparison between models for generated assets. The skill extends this into building and testing competing alternatives. [Source](https://teapawt.net/dummerspast39?sort=popular).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 Do not force a speculative choice when the cost of obtaining evidence is lower than the cost of choosing badly.

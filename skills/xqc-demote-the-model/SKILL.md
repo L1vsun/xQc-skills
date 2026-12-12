@@ -5,6 +5,10 @@ description: "Transfer tasks, leadership and state between models or agents with
 
 # Demote the model. Keep the project.
 
+> “I need you to do a smooth transition” — [xQc, as transcribed in a fan recap](https://teapawt.net/dummerspast39?sort=popular)
+
+**Stream origin:** He asks one model to hand over leadership to another. The handoff itself becomes part of the workflow. [Source](https://www.youtube.com/watch?v=6PB11HC_pzA).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 A model is a replaceable participant, not the project itself.

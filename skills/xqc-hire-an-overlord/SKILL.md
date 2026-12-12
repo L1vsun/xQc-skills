@@ -5,6 +5,10 @@ description: "Create and adapt temporary agent teams around actual bottlenecks. 
 
 # Hire an overlord. Then fire the org chart.
 
+> “i want to be like the guy in star wars who opens the pod bay and sends an army of robots out” — [xQc, as recalled by a viewer (wording not audio-verified)](https://www.reddit.com/r/Destiny/comments/1yj1pgg/xqc_is_becoming_a_prolific_software_engineer_he/)
+
+**Stream origin:** He describes agent coordination through familiar organizational and fictional metaphors. The skill extrapolates toward adaptable teams. [Source](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 Organize around functions and dependencies rather than permanent job titles.

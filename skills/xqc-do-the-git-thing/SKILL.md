@@ -5,6 +5,10 @@ description: "Coordinate checkpoints, isolated work and synchronization of code 
 
 # Do the Git thing.
 
+> “Do the git thing” — [xQc, as quoted by viewers](https://www.reddit.com/r/Destiny/comments/1yj1pgg/xqc_is_becoming_a_prolific_software_engineer_he/)
+
+**Stream origin:** He runs into the coordination problem of multiple agents sharing a project and discovers version control. [Source](https://www.reddit.com/r/Destiny/comments/1yj1pgg/xqc_is_becoming_a_prolific_software_engineer_he/).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 When multiple agents work, define what reality they are working against.

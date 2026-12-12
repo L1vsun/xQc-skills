@@ -5,6 +5,10 @@ description: "Parallelize distinct approaches and problem framings, not just sub
 
 # More agents. Different brains.
 
+> “SWARM IT!!!” — [xQc, as quoted in a clip discussion](https://www.reddit.com/r/aigamedev/comments/1yj7587/best_vibe_coder_of_our_generation/)
+
+**Stream origin:** He calls groups of agents swarms. The proposed skill makes independent approaches, not headcount, the unit of useful scale. [Source](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 A swarm of agents making the same assumption is one expensive assumption.

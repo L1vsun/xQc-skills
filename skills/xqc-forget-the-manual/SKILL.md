@@ -5,6 +5,8 @@ description: "Challenge inherited assumptions and test alternative workflows und
 
 # What if the manual is wrong?
 
+**Stream origin:** He encounters engineering practices through the problems he is trying to solve, rather than starting with a conventional workflow. This skill is an extrapolation, not a claim that abandoning established practices is better. [Source](https://www.reddit.com/r/Destiny/comments/1yj1pgg/xqc_is_becoming_a_prolific_software_engineer_he/).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 Distinguish hard constraints from conventions that may have made sense under older economics or tooling.

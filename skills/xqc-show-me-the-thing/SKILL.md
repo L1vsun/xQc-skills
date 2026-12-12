@@ -5,6 +5,10 @@ description: "Turn rough ideas into working prototypes instead of demanding a co
 
 # Show me the damn thing.
 
+> “HOLY COOK! NOT BAD! THAT IS HUGE!” — [xQc, as quoted in a Dec 9 clip post](https://www.xitter.gq/xQc_dailyy/status/2130650859587727577)
+
+**Stream origin:** He uses sketches and rough spoken requests, then evaluates the playable result. [Source](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 Treat sketches, voice rambles, metaphors, screenshots and incomplete ideas as design inputs, not malformed tickets.

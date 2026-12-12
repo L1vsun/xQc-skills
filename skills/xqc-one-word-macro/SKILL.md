@@ -5,6 +5,10 @@ description: "Compress recurring instructions into context-sensitive commands an
 
 # Bro, we already did this.
 
+> “these guys are new. they don't know what kind of code words we use” — [xQc, as transcribed in a fan recap](https://teapawt.net/dummerspast39?sort=popular)
+
+**Stream origin:** He wanted new agents to learn his existing shorthand instead of repeating every instruction. [Source](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 Notice repeated requests and extract the stable procedure behind them. Suggest a short invocation that expands into the relevant behavior, not a stale wall of prompt text.

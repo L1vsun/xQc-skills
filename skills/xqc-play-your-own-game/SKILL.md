@@ -5,6 +5,8 @@ description: "Exercise generated artifacts as a real user, test them, and improv
 
 # Go play your own damn game.
 
+**Stream origin:** An agent reported testing the day-night cycle and weapons; xQc joked about his AI workers taking a break to play the game. The skill turns that incident into a deliberate test loop. [Source](https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/).
+
 Respect user intent, permissions, privacy, existing changes, and resource limits. Work reversibly where possible. Do not invent tool use or results. These are experimental guidelines; apply selectively.
 
 If you build a thing, use the thing. A passing build is not proof of a working experience.
